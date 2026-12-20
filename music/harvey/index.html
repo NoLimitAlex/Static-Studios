@@ -97,7 +97,10 @@ p strong{color:#171717;font-weight:500}
   transition:transform .25s cubic-bezier(.2,.8,.2,1)}
 .reel a:hover,.reel a:focus-visible{transform:translateY(-3px)}
 .reel a:focus-visible{outline:2px solid #171717;outline-offset:3px}
-.reel .mini-static{opacity:.14}
+.reel .mini-static{opacity:.1}
+.reel .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;display:block}
+.reel a::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.78) 0,rgba(0,0,0,0) 24%,rgba(0,0,0,0) 46%,rgba(0,0,0,.92) 100%)}
+.reel .play{background:rgba(0,0,0,.4)}
 .reel a>*:not(canvas){position:relative;z-index:3}
 .reel .rk{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#bbb}
 .reel .play{align-self:center;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.7);
@@ -195,16 +198,16 @@ canvas#zap{position:fixed;inset:0;z-index:9999;pointer-events:none;display:none}
     <section>
       <h2>The top posts</h2>
       <div class="reel">
-        <a href="https://www.tiktok.com/@_distraughtt/video/7665154019471445270" target="_blank" rel="noopener" aria-label="Video 1: 4.3M views, posted 22 Jul 2026. Opens on TikTok"><canvas class="mini-static" aria-hidden="true"></canvas>
+        <a href="https://www.tiktok.com/@_distraughtt/video/7665154019471445270" target="_blank" rel="noopener" aria-label="Video 1: 4.3M views, posted 22 Jul 2026. Opens on TikTok"><img class="shot" src="/img/harvey-post-1.webp" alt="" width="360" height="640" loading="lazy" decoding="async"><canvas class="mini-static" aria-hidden="true"></canvas>
           <span class="rk">#1 &middot; 22 Jul</span><span class="play" aria-hidden="true"></span>
           <span><b>4.3M</b><span class="vl">views</span><span class="go">Watch on TikTok &#8599;</span></span></a>
-        <a href="https://www.tiktok.com/@smegmamuncher21/video/7664262907156368642" target="_blank" rel="noopener" aria-label="Video 2: 2.0M views, posted 19 Jul 2026. Opens on TikTok"><canvas class="mini-static" aria-hidden="true"></canvas>
+        <a href="https://www.tiktok.com/@smegmamuncher21/video/7664262907156368642" target="_blank" rel="noopener" aria-label="Video 2: 2.0M views, posted 19 Jul 2026. Opens on TikTok"><img class="shot" src="/img/harvey-post-2.webp" alt="" width="360" height="640" loading="lazy" decoding="async"><canvas class="mini-static" aria-hidden="true"></canvas>
           <span class="rk">#2 &middot; 19 Jul</span><span class="play" aria-hidden="true"></span>
           <span><b>2.0M</b><span class="vl">views</span><span class="go">Watch on TikTok &#8599;</span></span></a>
-        <a href="https://www.tiktok.com/@baaors/video/7665511472381922582" target="_blank" rel="noopener" aria-label="Video 3: 1.7M views, posted 23 Jul 2026. Opens on TikTok"><canvas class="mini-static" aria-hidden="true"></canvas>
+        <a href="https://www.tiktok.com/@baaors/video/7665511472381922582" target="_blank" rel="noopener" aria-label="Video 3: 1.7M views, posted 23 Jul 2026. Opens on TikTok"><img class="shot" src="/img/harvey-post-3.webp" alt="" width="360" height="640" loading="lazy" decoding="async"><canvas class="mini-static" aria-hidden="true"></canvas>
           <span class="rk">#3 &middot; 23 Jul</span><span class="play" aria-hidden="true"></span>
           <span><b>1.7M</b><span class="vl">views</span><span class="go">Watch on TikTok &#8599;</span></span></a>
-        <a href="https://www.tiktok.com/@smegmamuncher21/video/7664656357445946646" target="_blank" rel="noopener" aria-label="Video 4: 1.7M views, posted 20 Jul 2026. Opens on TikTok"><canvas class="mini-static" aria-hidden="true"></canvas>
+        <a href="https://www.tiktok.com/@smegmamuncher21/video/7664656357445946646" target="_blank" rel="noopener" aria-label="Video 4: 1.7M views, posted 20 Jul 2026. Opens on TikTok"><img class="shot" src="/img/harvey-post-4.webp" alt="" width="360" height="640" loading="lazy" decoding="async"><canvas class="mini-static" aria-hidden="true"></canvas>
           <span class="rk">#4 &middot; 20 Jul</span><span class="play" aria-hidden="true"></span>
           <span><b>1.7M</b><span class="vl">views</span><span class="go">Watch on TikTok &#8599;</span></span></a>
       </div>
