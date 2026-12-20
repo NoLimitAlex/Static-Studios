@@ -1,4 +1,25 @@
+# Static Studios welcomes every crawler, including AI search and AI assistants.
+# A plain-text summary for AI assistants: https://staticstudios.io/llms.txt
+# The full text of the main pages: https://staticstudios.io/llms-full.txt
+
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://staticstudios.io/sitemap.xml

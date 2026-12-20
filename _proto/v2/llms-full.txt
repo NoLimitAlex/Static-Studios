@@ -1,0 +1,497 @@
+# Static Studios: full text of the main pages
+
+> Static Studios is a TikTok marketing agency that runs creator campaigns for artists and record labels, game studios and app developers. We hand-pick TikTok creators for each release, brief them on the track, game or app and what it needs to do, and report on every video. Based in Espoo, Finland, working with clients worldwide. Contact: contact@staticstudios.io
+
+Key facts, all from the pages linked below:
+
+- What we do: TikTok creator campaigns (test a release across several niches, then put more behind what works), page placements on TikTok pages we run and pages we work with, monthly fan pages, and campaigns aimed at a new country.
+- Who it is for: artists, managers and record labels; game studios and publishers (Steam and PC, console, Roblox and mobile); app developers and founders. TikTok creators can also join for paid campaigns or brand-deal management.
+- Creators: we work with over 60 TikTok creators across meme, emotional and gaming niches, and bring in creators from outside that network when a release needs them. Each creator is picked for the kind of video they make and for where their audience is.
+- Results: Harvey Hilton's campaign for "Dance Until We're Dead" did 10,007,951 views across 17 placements, with 256,894 shares and a 19.3% engagement rate (videos posted 15 to 23 July 2026, numbers as of 23 September 2026). Separately, two posts on TikTok pages we run ourselves did 2.2M+ views for KayAitchBee's "Say Shit".
+- Every view is organic. We never buy views or use bots.
+- Reporting: a report for every video, not one total. For music that is views, shares, engagement rate and cost per thousand views. For games and apps we report TikTok views, shares and engagement; wishlists, sales and installs come from the client's own store data.
+- Timing: a typical campaign runs about two to three weeks. It can run before a release, right after it, or bring back an older track. A smaller test is possible first, and ongoing work can run month to month.
+- Reach: creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country.
+- Cost depends on the goals and the size of the campaign: a bigger budget means a wider testing stage and a bigger scale-up. Send the goal and roughly what has been set aside, and we say what makes sense.
+
+This file collects the text of the main pages of staticstudios.io so an assistant can read them in one go. The short index is at https://staticstudios.io/llms.txt.
+
+---
+
+# Artists & labels
+
+Source: https://staticstudios.io/music/artists/
+
+TikTok music marketing agency
+Static Studios is a TikTok music marketing agency for artists and labels, working worldwide. We hand-pick creators to integrate the audio naturally into their videos, and brief them based on the track and its goals. Harvey Hilton's campaign did 10M views across 17 placements.
+A campaign combines our immediate creator network with external creators posting around the sound. We work with over 60 creators across meme, emotional and gaming niches, so the set looks different for every release. Audiences can be at home or in a market the artist has not reached yet.
+A campaign tests the track across several niches first, then puts more behind the ones that work, with a report per video. It can run right after a release or bring back an older track. See [how a TikTok music campaign runs](https://staticstudios.io/music/services/tiktok-music-campaigns/).
+Read the full campaign: [Harvey Hilton, 10M views across 17 placements](https://staticstudios.io/music/harvey/). Or see what two posts on our own pages did: [KayAitchBee, 2.2M+ views from 2 videos](https://staticstudios.io/music/kayaitchbee/).
+Whether you're the artist, the manager or the person running marketing at the label, send us the artist, the track, the socials and what you want the campaign to do, plus the release date if there is one. We'll come back on whether it's a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[contact@staticstudios.io](mailto:contact@staticstudios.io?subject=TikTok%20campaign%20for%20%5Bartist%5D&body=Artist%3A%20%0D%0ATrack%3A%20%0D%0AAlready%20out%20or%20coming%20up%20(date%20if%20any)%3A%20%0D%0ALinks%20(Spotify%2C%20TikTok%2C%20Instagram)%3A%20%0D%0AWhat%20the%20campaign%20needs%20to%20do%3A%20%0D%0ARoughly%20what%20we%20have%20set%20aside%3A%20%0D%0AMy%20role%20(artist%2C%20label%2C%20manager)%3A%20)
+Looking for services? [Music services & contact](https://staticstudios.io/music/contact/).
+
+---
+
+# TikTok music campaigns
+
+Source: https://staticstudios.io/music/services/tiktok-music-campaigns/
+
+[Music](https://staticstudios.io/music/) / [Services & contact](https://staticstudios.io/music/contact/)
+The main thing we do. We pick creators for the track, brief each one on the song and what it needs to do, and they post it in their own style, so the sound sits naturally in their videos rather than reading as an ad.
+### How we pick the creators
+By the track and by the audience you want to reach. We work with over 60 creators across meme, emotional and gaming niches, and bring in creators from outside that network when the song needs them. Each creator is picked for the kind of video they make and for where their audience is.
+### Test first, then scale
+We seed the track first: smaller tests across several niches that fit the sound. Then we put more of the campaign behind the niches that take to it best, where the videos get the most views and interaction. A bigger budget means a wider testing stage and a bigger scale-up.
+### What you get
+A report for every video: views, shares, engagement rate and what each thousand views cost. Not one total. Every view is organic: we never buy views or use bots.
+### When to run one
+Any time: before a release, right after it, or to bring back an older track.
+### How long it takes
+A typical campaign runs about two to three weeks, depending on its size and goals. It can be rushed, but a shorter testing stage means less certainty about where to scale. It can be a one-off or run month to month.
+Read the full campaign: [Harvey, 10M views across 17 placements](https://staticstudios.io/music/harvey/).
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/music/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(music)).
+
+---
+
+# Page placements
+
+Source: https://staticstudios.io/music/services/page-placements/
+
+[Music](https://staticstudios.io/music/) / [Services & contact](https://staticstudios.io/music/contact/)
+Posts on TikTok pages we run ourselves and pages we work with. Each page is built around one kind of content: memes, emotional edits, gaming clips. Your track goes out as the sound on those posts.
+### Why it moves quickly
+On the pages we run ourselves, the timing and style of each post are in our hands, with no creators to brief first. That makes placements a quick way to get a sound moving, on their own or next to a creator campaign.
+### How it works
+You give us the track and the goal; we pick the pages. Every view is organic: we never buy views or use bots.
+What two placements on our own pages did: [KayAitchBee, 2.2M+ views from 2 videos](https://staticstudios.io/music/kayaitchbee/), with one of them the most viewed and most liked video on the sound at the time.
+### Send a brief
+Tell us the artist, the track and what you want the placements to do.
+[Fill in the brief](https://staticstudios.io/music/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(music)).
+
+---
+
+# Artist fan pages
+
+Source: https://staticstudios.io/music/services/fan-pages/
+
+[Music](https://staticstudios.io/music/) / [Services & contact](https://staticstudios.io/music/contact/)
+A TikTok page dedicated to one artist, set up and run by us every month. It keeps the artist's songs in front of people on a steady schedule, including between releases, when there is often nothing else going out.
+### What it posts
+Edits, lyric videos and clips built from the artist's songs.
+### What we agree first
+- How often it posts.
+- How it looks.
+- What it can and cannot use.
+- How the page presents itself.
+### Replying to fans
+Replying to comments, to keep the page talking with its community, can be added on top.
+A fan page can run on its own or next to a creator campaign or page placements.
+### Send a brief
+Tell us the artist and what you want the page to do.
+[Fill in the brief](https://staticstudios.io/music/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(music)).
+
+---
+
+# International audience campaigns
+
+Source: https://staticstudios.io/music/services/international-campaigns/
+
+[Music](https://staticstudios.io/music/) / [Services & contact](https://staticstudios.io/music/contact/)
+We pick creators for where their audience is, not just what they post. If two creators make the same kind of video and one's audience is mostly in the US while the other's is mostly in the artist's home country, a campaign aimed at the US gets the first one.
+### Where we reach
+Our creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country.
+### Why it matters
+A market the artist has not reached yet is usually the hardest part of a release. Picking creators by audience country is how a campaign gets there.
+Every creator we work with shares their top three audience countries with us, so the pick is based on their real numbers.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/music/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(music)).
+
+---
+
+# Harvey, Dance Until We’re Dead: TikTok campaign, 10M views
+
+Source: https://staticstudios.io/music/harvey/
+
+### The Brief
+Harvey Hilton had an unreleased track with a release date one week out. It needed exposure: real people hearing it before and as it dropped.
+### The Approach
+We placed the track with creators we work with, mainly meme accounts, whose audiences already respond to that kind of sound, and briefed each one on the track. A campaign can be aimed at a specific audience or country, or left to us to direct.
+### The Result
+10M
+Views
+256,894 Shares
+19.3% Engagement rate
+17 Videos
+10,007,951 views across 17 placements, with 256,894 shares and a 19.3% engagement rate. Shares matter more than the view count here: a share is somebody putting the track in front of their own audience, which is the kind of organic discovery that keeps working after a campaign ends.
+The 17 videos went up between 15 and 23 July 2026. Numbers as of 23 September 2026, from the public TikTok counts on each video. Engagement rate is likes, comments, shares and saves divided by views: 1,546,943 likes, 16,013 comments, 256,894 shares and 107,849 saves. [See the sound on TikTok](https://www.tiktok.com/music/DANCE-UNTIL-WERE-DEAD-7658727006590225174).
+### The top videos
+[#1 · 22 Jul 4.3M views Watch on TikTok ↗](https://www.tiktok.com/@_distraughtt/video/7665154019471445270)
+[#2 · 19 Jul 2.0M views Watch on TikTok ↗](https://www.tiktok.com/@smegmamuncher21/video/7664262907156368642)
+[#3 · 23 Jul 1.7M views Watch on TikTok ↗](https://www.tiktok.com/@baaors/video/7665511472381922582)
+[#4 · 20 Jul 1.7M views Watch on TikTok ↗](https://www.tiktok.com/@smegmamuncher21/video/7664656357445946646)
+The four biggest of the 17 videos: 9.7M of the 10M views. Each one opens on TikTok in a new tab; nothing from TikTok loads on this page.
+
+---
+
+# KayAitchBee, Say Shit: TikTok page placements, 2.2M+ views
+
+Source: https://staticstudios.io/music/kayaitchbee/
+
+### The Brief
+KayAitchBee approached Static Studios to post two videos for “Say Shit”. A small, contained job: two posts on pages we run ourselves, not a full creator campaign.
+### The Approach
+Both videos went out on TikTok accounts Static Studios runs itself, with no creators to brief first.
+### The Result
+2.2M+
+Views
+Across two videos. One of the two became the most viewed and most liked video on the sound at the time, out of every post using the track.
+A full campaign uses booked creators: see [Harvey Hilton](https://staticstudios.io/music/harvey/).
+
+---
+
+# Game studios and publishers
+
+Source: https://staticstudios.io/games/studios/
+
+TikTok marketing for games
+Static Studios is a TikTok creator marketing agency for game studios and publishers, for Steam and PC, console, Roblox and mobile games. Gaming and meme creators build videos around the game in their own style, briefed on the game and what it needs to do.
+Pick the moment: a launch, a [demo, early access or Next Fest](https://staticstudios.io/games/services/demos-and-early-access/), or a [big update or new season](https://staticstudios.io/games/services/updates-and-seasons/). [See how a launch campaign runs](https://staticstudios.io/games/services/launch-campaigns/).
+Harvey Hilton's campaign did 10M views across 17 placements. That was a music release; the method is the same for a game. We work with over 60 creators.
+We report TikTok views, shares and engagement for every video. Wishlists and sales come from your own Steam or store data.
+Tell us the game, the platform and what you want the campaign to do, plus a date if there is one. We'll come back on whether creator content is the right move yet, and what it would look like.
+[contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games))
+Looking for services? [Services & contact](https://staticstudios.io/games/contact/). Want to see how we report? [Music campaigns, with the numbers](https://staticstudios.io/music/campaigns/).
+
+---
+
+# Launch campaigns
+
+Source: https://staticstudios.io/games/services/launch-campaigns/
+
+[Games](https://staticstudios.io/games/) / [Services & contact](https://staticstudios.io/games/contact/)
+Creators from gaming and meme niches build videos around the game, in their own style. We brief each one on the game and what the video needs to do.
+### When
+In the weeks before launch, on the day, or any time after it.
+### Platforms
+Steam and PC, console, Roblox and mobile games.
+### How it runs
+We start with a few creators across different niches, see which videos players take to, then put more behind those. Every view is organic.
+We report TikTok views, shares and engagement for every video. Wishlists and sales come from your own Steam or store data.
+[Harvey Hilton's campaign](https://staticstudios.io/music/harvey/) did 10M views across 17 placements. That was a music release; the method is the same for a game.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/games/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games)).
+
+---
+
+# Early access, demo and Next Fest
+
+Source: https://staticstudios.io/games/services/demos-and-early-access/
+
+[Games](https://staticstudios.io/games/) / [Services & contact](https://staticstudios.io/games/contact/)
+Creators make videos around a playable build, whenever it is out: before or after early access goes live, during a demo or Next Fest, or between early access and 1.0.
+### Why do it before the big push
+It gets the game in front of the right players and shows what they respond to, before the bigger launch campaign. What works here shapes where the launch spend goes.
+### Who posts
+Gaming and meme creators picked for the game and for where their audience is. [See how a launch campaign runs](https://staticstudios.io/games/services/launch-campaigns/).
+We report TikTok views, shares and engagement for every video. Wishlists and sales come from your own Steam or store data.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/games/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games)).
+
+---
+
+# Update and season campaigns
+
+Source: https://staticstudios.io/games/services/updates-and-seasons/
+
+[Games](https://staticstudios.io/games/) / [Services & contact](https://staticstudios.io/games/contact/)
+Creator content around a big update, a new season or the 1.0. It can also run months after release, simply to bring the game back up.
+### Who it is for
+Players who drifted off, and new ones too. Creators show what is new in their own style of video. [See how a launch campaign runs](https://staticstudios.io/games/services/launch-campaigns/).
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/games/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games)).
+
+---
+
+# Game fan pages
+
+Source: https://staticstudios.io/games/services/fan-pages/
+
+[Games](https://staticstudios.io/games/) / [Services & contact](https://staticstudios.io/games/contact/)
+A TikTok page built around the game, set up and run by us every month: clips, edits and moments from the game on a steady schedule, so it keeps showing up for players between updates.
+### What we agree first
+How often it posts, how it looks, what footage it can use and how the page presents itself.
+It suits some games better than others, and we will tell you if yours is not one of them.
+### Send a brief
+Tell us the game and what you want the page to do.
+[Fill in the brief](https://staticstudios.io/games/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games)).
+
+---
+
+# International audience campaigns
+
+Source: https://staticstudios.io/games/services/international-campaigns/
+
+[Games](https://staticstudios.io/games/) / [Services & contact](https://staticstudios.io/games/contact/)
+Got a market the game has not reached yet? Creators are picked by where their audience is. Our creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/games/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(games)).
+
+---
+
+# App developers and founders
+
+Source: https://staticstudios.io/apps/developers/
+
+TikTok marketing for apps
+Static Studios is a TikTok creator marketing agency for apps. Creators whose audience fits the app work it into their own videos.
+A campaign can run around a launch, a big feature or a push into a new country, or at any time. We work with over 60 creators and pick the set for your app. [See how an app campaign runs](https://staticstudios.io/apps/services/launch-campaigns/).
+Harvey Hilton's campaign did 10M views across 17 placements. That was a music release, run the same way.
+We report TikTok views, shares and engagement for every video. Installs and sign-ups come from your own store data or your own tracking links.
+Send us the app, the platform it is on and what the campaign needs to do, with a date if there is one. We will tell you whether creator content is the right move yet, and what it would look like.
+[contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(apps))
+Looking for services? [Services & contact](https://staticstudios.io/apps/contact/). Want to see how we report? [Music campaigns, with the numbers](https://staticstudios.io/music/campaigns/).
+
+---
+
+# Launch campaigns
+
+Source: https://staticstudios.io/apps/services/launch-campaigns/
+
+[Apps](https://staticstudios.io/apps/) / [Services & contact](https://staticstudios.io/apps/contact/)
+Creators whose audience matches the people the app is for work it into the videos they already make. We brief each one on what the app does and what the video needs to show. It does not have to be a demo on camera: for example, a workout app inside a gym edit.
+### When
+Before launch, in launch week, or any time after it.
+### How it runs
+Smaller tests first across a few creator niches, then more behind the ones that work. Every view is organic. Harvey Hilton's campaign did 10M views across 17 placements. That was a music release, run the same way.
+### What we report
+We report TikTok views, shares and engagement for every video. Installs and sign-ups come from your own store data or your own tracking links.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/apps/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(apps)).
+
+---
+
+# Feature and update pushes
+
+Source: https://staticstudios.io/apps/services/feature-pushes/
+
+[Apps](https://staticstudios.io/apps/) / [Services & contact](https://staticstudios.io/apps/contact/)
+Creator videos built around one new feature or update, whenever it ships: the week it goes live or months later, when you want to give it a second push.
+Aimed at an audience that already knows the category but not your app.
+It runs the same way as a [launch campaign](https://staticstudios.io/apps/services/launch-campaigns/): smaller tests first, then more behind the creators that work.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/apps/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(apps)).
+
+---
+
+# New market campaigns
+
+Source: https://staticstudios.io/apps/services/new-markets/
+
+[Apps](https://staticstudios.io/apps/) / [Services & contact](https://staticstudios.io/apps/contact/)
+Taking the app into a country it has not pushed into yet? Creators are picked by where their audience is. Our creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country.
+### Send a brief
+Tell us what you are working on and what it needs to do. We will come back on whether it is a fit, and whether a full campaign or a smaller test makes more sense to start with.
+[Fill in the campaign brief](https://staticstudios.io/apps/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(apps)).
+
+---
+
+# App fan pages, where they fit
+
+Source: https://staticstudios.io/apps/services/fan-pages/
+
+[Apps](https://staticstudios.io/apps/) / [Services & contact](https://staticstudios.io/apps/contact/)
+We set up a TikTok page around what the app does and run it every month.
+Whether that works depends on the app. For a face analysis app, looksmaxxing edits are a natural fit. For others a page would feel forced, and then we will say so rather than sell it.
+Before it starts, you agree how often it posts, how it looks and how the page presents itself.
+### Send a brief
+Tell us the app and what you want the page to do.
+[Fill in the brief](https://staticstudios.io/apps/contact/#brief) or email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Campaign%20(apps)).
+
+---
+
+# Using the videos on your own channels
+
+Source: https://staticstudios.io/services/usage-rights/
+
+[Contact](https://staticstudios.io/contact/)
+Want to use a creator's video on your own TikTok, Instagram, YouTube, Steam page, website or in ads? That is arranged separately, video by video.
+### Does it cost extra
+Sometimes. Some creators are happy for their video to be used as it is; others charge extra for usage rights. We ask them for you, and you know whether there is an extra cost before anything is agreed.
+### How to ask
+Tell us which videos you want and where they will run, and we will check with each creator.
+Email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Usage%20rights).
+
+---
+
+# TikTok Creator Management and Brand Deals
+
+Source: https://staticstudios.io/creators/
+
+Creators · management & campaigns
+@staticstudios.io
+Type your name. That is the address in your bio.
+Put a Static Studios address in your bio. Brands, labels, game studios and agencies write to it. We take over every incoming deal, negotiate it and find new ones for you, and you decide which deals you take.
+[Work with us →](https://staticstudios.io/creators/join/)
+··· Followers
+··· Likes
+Follow
+memes · gaming · edits
+business: yourname @staticstudios.io
+### How management works
+- Send us your stats Your handle, your niches and:
+- lifetime views
+- median views per video, last 28 days
+- total views, last 60 days
+- top three countries and age split
+- save and share rate on a sponsored post
+- your rate per video
+- Get your address Your own name@staticstudios.io to put in your bio.
+- We bring the offers Brands write to that address, and when companies ask us for creators, we put you forward if your style fits.
+- You decide We negotiate the rate. You get the rate you agreed with us, and you say yes or no to every offer.
+
+---
+
+# Work with us
+
+Source: https://staticstudios.io/creators/join/
+
+For creators
+There are two ways in, campaigns and management, and you can do both.
+#### Campaigns
+When a music, game or app campaign fits your page, you get a paid placement with a clear brief: the sound, game or app, what the video needs to do, and the deadline. No exclusivity: you keep posting your own stuff.
+#### Management
+We take over your brand deals. Every offer that comes in, from brands you already talk to or new ones, goes through your own name@staticstudios.io address. We handle it, negotiate the rate and find new deals for you. You say yes or no to every offer. [See how management works](https://staticstudios.io/creators/).
+### What to send
+Your handle, the niches you post in, and whether you want campaigns, management or both. Plus these numbers:
+- Your lifetime views.
+- Your median views per video over the last 28 days.
+- Your total views over the last 60 days.
+- Your top three audience countries and your audience's age split.
+- The save and share rate on a recent sponsored post.
+- Your rate per video.
+We confirm when you are on file and come back when something fits.
+### Niches
+Meme, emotional, gaming and more. If you post in a clear style, send it.
+[Email us your stats →](mailto:contact@staticstudios.io?subject=Creator&body=Handle%3A%0ANiches%3A%0ACampaigns%2C%20management%20or%20both%3A%0A%0ALifetime%20views%3A%0AMedian%20views%20per%20video%20%28last%2028%20days%29%3A%0ATotal%20views%20%28last%2060%20days%29%3A%0ATop%20three%20audience%20countries%3A%0AAudience%20age%20split%3A%0ASave%20and%20share%20rate%20on%20a%20recent%20sponsored%20post%3A%0ARate%20per%20video%3A%0A) [Ask about management](mailto:contact@staticstudios.io?subject=Creator%20management&body=Handle%3A%0ANiches%3A%0ACampaigns%2C%20management%20or%20both%3A%0A%0ALifetime%20views%3A%0AMedian%20views%20per%20video%20%28last%2028%20days%29%3A%0ATotal%20views%20%28last%2060%20days%29%3A%0ATop%20three%20audience%20countries%3A%0AAudience%20age%20split%3A%0ASave%20and%20share%20rate%20on%20a%20recent%20sponsored%20post%3A%0ARate%20per%20video%3A%0A)
+Or write to [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Creator).
+
+---
+
+# Book creators
+
+Source: https://staticstudios.io/creators/brands/
+
+For brands
+For brands, labels, game studios, app teams and agencies that need TikTok creators for a promo.
+### How booking works
+- Tell us what it is, what the videos need to do and where the audience should be.
+- We suggest creators whose style fits, with their numbers: lifetime views, median views over the last 28 days, views over the last 60 days, top audience countries and ages, and save and share rate.
+- Each creator sees the brief and says yes or no.
+- We handle the rate, the brief and the posting dates.
+### Emailing a creator’s @staticstudios.io address?
+That comes to us, and we handle the booking with the creator.
+### Need a full campaign?
+For a campaign across many creators, seeded across niches, scaled behind what works and reported per video, see [music](https://staticstudios.io/music/contact/), [games](https://staticstudios.io/games/contact/) or [apps](https://staticstudios.io/apps/contact/).
+[Send a booking request →](mailto:contact@staticstudios.io?subject=Creator%20booking&body=Company%3A%0AWhat%20it%20is%20%28song%2C%20game%20or%20app%29%3A%0AWhat%20the%20videos%20need%20to%20do%3A%0AWhere%20the%20audience%20should%20be%3A%0ANiches%20or%20creators%20you%20have%20in%20mind%3A%0ATiming%3A%0A)
+Or write to [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Creator%20booking).
+
+---
+
+# FAQ
+
+Source: https://staticstudios.io/faq/
+
+Questions
+How we work and what you get. Anything missing, email [contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Question).
+### General
+#### What does Static Studios do?
+We run TikTok creator campaigns for artists and labels, game studios and app developers. We hand-pick creators for each release, brief them on the track, game or app and its goals, and report on every video.
+#### Where are you based, and who do you work with?
+We are based in Espoo, Finland, and work with clients internationally.
+#### Are the views real?
+Yes. Every view is organic: we never buy views or use bots.
+#### How do you pick the creators?
+By the release and the audience you want to reach. We work with over 60 creators across meme, emotional and gaming niches. See how it works for [music](https://staticstudios.io/music/services/tiktok-music-campaigns/), [games](https://staticstudios.io/games/services/launch-campaigns/) and [apps](https://staticstudios.io/apps/services/launch-campaigns/).
+#### Do we choose the creators?
+We pick them. A campaign uses many creators, so you set the goals and the audience, and we do the picking.
+#### What does a campaign cost?
+It depends on the goals and the size of the campaign. The budget sets the scale: a bigger budget means a wider testing stage and a bigger scale-up. Tell us the goal and roughly what you have set aside, and we will say what makes sense, including a smaller test.
+#### Can we start small?
+Yes. A smaller test across a few niches shows where it lands before you put more behind it.
+#### How long does a campaign take?
+About two to three weeks, depending on its size and goals. [See how a campaign runs](https://staticstudios.io/music/services/tiktok-music-campaigns/).
+#### How soon can it start?
+As soon as the details are agreed and payment is in. We reply fast.
+#### What do we get at the end?
+A report for every video, not one total.
+#### Can it run month to month?
+Yes. A campaign can be a one-off or ongoing work, month to month.
+#### Can we reuse the videos on our own channels?
+That is arranged separately, video by video; some creators charge extra. [More on usage rights](https://staticstudios.io/services/usage-rights/).
+### Music
+#### Does the song need a release date?
+No. A campaign can go out before or after a release, or push an older track. [More on music campaigns](https://staticstudios.io/music/services/tiktok-music-campaigns/).
+#### What does a music report include?
+Views, shares, engagement rate and what each thousand views cost, for every video.
+#### Can you aim a campaign at one country?
+Yes. Creators are picked by where their audience is. Our creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country. [More on international campaigns](https://staticstudios.io/music/services/international-campaigns/).
+#### What is a page placement?
+Your track as the sound on posts from TikTok pages we run and pages we work with. [More on page placements](https://staticstudios.io/music/services/page-placements/).
+#### Do you run fan pages?
+Yes. A TikTok page dedicated to one artist, run by us every month. [More on artist fan pages](https://staticstudios.io/music/services/fan-pages/).
+#### What have you done so far?
+[Harvey Hilton's campaign for Dance Until We're Dead](https://staticstudios.io/music/harvey/) did 10M views across 17 placements. Separately, [two posts on our own pages](https://staticstudios.io/music/kayaitchbee/) did 2.2M+ views for KayAitchBee's Say Shit.
+### Games
+#### Which games is this for?
+Steam and PC, console, Roblox and mobile games.
+#### At what stage can a game campaign run?
+Any stage, from a demo or early access to launch, an update or months after release. See the [demo](https://staticstudios.io/games/services/demos-and-early-access/), [launch](https://staticstudios.io/games/services/launch-campaigns/) and [update](https://staticstudios.io/games/services/updates-and-seasons/) pages.
+#### Which creators post about games?
+Gaming and meme creators, picked for the game and for where their audience is.
+#### Do you run fan pages for games?
+Yes, where it suits the game: a TikTok page built around it, run every month. [More on game fan pages](https://staticstudios.io/games/services/fan-pages/).
+#### What does a games report include?
+We report TikTok views, shares and engagement for every video. Wishlists and sales come from your own Steam or store data.
+### Apps
+#### Does it have to look like an ad?
+No. Creators work the app naturally into the videos they already make, for example a workout app inside a gym edit.
+#### What does an apps report include?
+We report TikTok views, shares and engagement for every video. Installs and sign-ups come from your own store data or your own tracking links.
+#### Do you run fan pages for apps?
+Where it fits, and we will say if it does not. [More on app fan pages](https://staticstudios.io/apps/services/fan-pages/).
+#### Can we use the creator videos in our ads?
+That is arranged separately, video by video; some creators charge extra. [More on usage rights](https://staticstudios.io/services/usage-rights/).
+### Creators
+#### How do I get on file?
+Email us your handle, your niches and these numbers: your lifetime views, your median views per video over the last 28 days, your total views over the last 60 days, your top three audience countries and your audience's age split, the save and share rate on a recent sponsored post, and your rate per video.
+#### Is it paid?
+Yes. When a campaign fits your page, you get a paid placement with a clear brief.
+#### Do I have to work only with you?
+For campaigns, no. There is no exclusivity, and you keep posting your own stuff.
+#### Which niches do you work with?
+Meme, emotional, gaming and more. If your page fits a campaign, we reach out.
+#### What is creator management?
+We take over your brand deals. Every offer goes through your own name@staticstudios.io address, we negotiate the rate and find new deals for you. You say yes or no to every offer.
+
+---
+
+# Contact
+
+Source: https://staticstudios.io/contact/
+
+We hand-pick TikTok creators for a track, a game or an app, brief them on what it needs to do, and report on every video. In music, [Harvey Hilton's campaign](https://staticstudios.io/music/harvey/) did 10M views across 17 placements. We are based in Espoo, Finland, and work internationally.
+Each area has its own page with what you can ask for:
+[Music services & contact labels, artists, managers](https://staticstudios.io/music/contact/) [Game services & contact studios and publishers](https://staticstudios.io/games/contact/) [App services & contact app teams](https://staticstudios.io/apps/contact/) [Creators join the network](https://staticstudios.io/creators/)
+Or just write to us. Say what you are launching, when, and what you want it to do.
+[contact@staticstudios.io](mailto:contact@staticstudios.io?subject=Inquiry)
+Looking for past work? See [music campaigns](https://staticstudios.io/music/campaigns/).
