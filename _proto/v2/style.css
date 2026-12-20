@@ -630,3 +630,51 @@ a.camp-card:hover .card-cue,a.camp-card:focus-visible .card-cue{color:var(--ink)
   .home-nav a{font-size:13px;padding:10px 14px;min-height:44px}
 }
 
+/* ---- clarity pass (20 Dec 2026) ----
+   Every content page opens with what it is, one real number and one button.
+   Steps, fact rows and figures stand in for paragraphs. */
+.top5{margin:0 0 44px}
+.top5 h1{margin:0 0 14px}
+.note .top5 .what,.top5 .what{font-size:15px;line-height:1.75;color:var(--text-2);margin:0 0 24px;max-width:52ch}
+.top5-row{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);margin-right:auto;min-width:0}
+.proof b{font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:clamp(36px,5.4vw,52px);line-height:.95;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.proof span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);line-height:1.5;max-width:34ch}
+.proof:hover span,.proof:focus-visible span{color:var(--ink)}
+.top5 .btn,.cta5 .btn{font-size:13px;padding:15px 22px;letter-spacing:.08em;white-space:nowrap}
+.steps{list-style:none;margin:0 0 40px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1px;background:var(--line);border:1px solid var(--line);counter-reset:s}
+.steps li{background:var(--paper);padding:18px 18px 20px;counter-increment:s;font-size:13px;line-height:1.7;color:var(--text-2)}
+.steps li::before{content:counter(s);display:block;font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:26px;line-height:1;color:var(--ink);margin-bottom:10px}
+.steps b{display:block;color:var(--ink);font-size:14px;font-weight:500;margin-bottom:3px}
+.facts{margin:0 0 40px;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.6;padding-top:2px}
+.facts dd{margin:0;font-size:14px;line-height:1.7;color:var(--text-2)}
+.cta5{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:8px 0 26px}
+.cta5 p,.note .cta5 p{margin:0;font-size:12px;color:var(--muted)}
+.posts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 12px}
+.posts a{position:relative;aspect-ratio:9/16;display:flex;flex-direction:column;justify-content:space-between;padding:12px;
+  border:1px solid var(--line-2);background:#111113 var(--shot,none) center/cover;text-decoration:none;color:var(--ink);overflow:hidden;
+  transition:transform .2s ease,border-color .2s ease}
+.posts a:hover,.posts a:focus-visible{transform:translateY(-3px);border-color:var(--ink)}
+.posts .mini-static{opacity:.12}
+.posts a>*:not(canvas){position:relative;z-index:3}
+.posts .rk{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.posts .play{align-self:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(242,240,235,.6);display:flex;align-items:center;justify-content:center}
+.posts .play::before{content:"";margin-left:3px;border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent}
+.posts b{display:block;font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:26px;line-height:1}
+.posts .vl{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.note .posts-note,.posts-note{font-size:11px;color:var(--muted);margin:0 0 40px}
+.hdr-btn{font-size:11px;padding:10px 16px}
+.cr-proof{font-size:12px;color:var(--muted);margin:16px 0 0}
+.cr-proof b{font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:20px;color:var(--ink);margin-right:6px}
+@media(max-width:600px){
+  .top5-row{gap:16px}
+  .top5 .btn{width:100%;justify-content:center;text-align:center}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .facts div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hdr-btn{padding:9px 12px;font-size:10px}
+}
+
