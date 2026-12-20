@@ -1,0 +1,64 @@
+# Static Studios
+
+> Static Studios is a TikTok marketing agency that runs creator campaigns for artists and record labels, game studios and app developers. We hand-pick TikTok creators for each release, brief them on the track, game or app and what it needs to do, and report on every video. Based in Espoo, Finland, working with clients worldwide. Contact: contact@staticstudios.io
+
+Key facts, all from the pages linked below:
+
+- What we do: TikTok creator campaigns (test a release across several niches, then put more behind what works), page placements on TikTok pages we run and pages we work with, monthly fan pages, and campaigns aimed at a new country.
+- Who it is for: artists, managers and record labels; game studios and publishers (Steam and PC, console, Roblox and mobile); app developers and founders. TikTok creators can also join for paid campaigns or brand-deal management.
+- Creators: we work with over 60 TikTok creators across meme, emotional and gaming niches, and bring in creators from outside that network when a release needs them. Each creator is picked for the kind of video they make and for where their audience is.
+- Results: Harvey Hilton's campaign for "Dance Until We're Dead" did 10,007,951 views across 17 placements, with 256,894 shares and a 19.3% engagement rate (videos posted 15 to 23 July 2026, numbers as of 23 September 2026). Separately, two posts on TikTok pages we run ourselves did 2.2M+ views for KayAitchBee's "Say Shit".
+- Every view is organic. We never buy views or use bots.
+- Reporting: a report for every video, not one total. For music that is views, shares, engagement rate and cost per thousand views. For games and apps we report TikTok views, shares and engagement; wishlists, sales and installs come from the client's own store data.
+- Timing: a typical campaign runs about two to three weeks. It can run before a release, right after it, or bring back an older track. A smaller test is possible first, and ongoing work can run month to month.
+- Reach: creators' audiences are biggest in the US and Europe, and a campaign can be aimed at almost any major country.
+- Cost depends on the goals and the size of the campaign: a bigger budget means a wider testing stage and a bigger scale-up. Send the goal and roughly what has been set aside, and we say what makes sense.
+
+## Music
+
+- [TikTok music marketing for artists and labels](https://staticstudios.io/music/artists/): what we do for artists, managers and labels, and how to brief us.
+- [TikTok music campaigns](https://staticstudios.io/music/services/tiktok-music-campaigns/): how creators are picked, how a campaign tests and scales, what the report shows and how long it takes.
+- [Page placements](https://staticstudios.io/music/services/page-placements/): a track as the sound on posts from TikTok pages we run and pages we work with, a quick way to get a sound moving.
+- [Artist fan pages](https://staticstudios.io/music/services/fan-pages/): a TikTok page dedicated to one artist, set up and run every month.
+- [Campaigns aimed at a new country](https://staticstudios.io/music/services/international-campaigns/): creators picked by where their audience is.
+- [Case study: Harvey Hilton, Dance Until We're Dead](https://staticstudios.io/music/harvey/): 10M views across 17 placements, with dates, the top videos and how the engagement rate is worked out.
+- [Case study: KayAitchBee, Say Shit](https://staticstudios.io/music/kayaitchbee/): 2.2M+ views from two posts on our own pages.
+- [Music services and campaign brief](https://staticstudios.io/music/contact/): every music service and a brief to send by email.
+
+## Games
+
+- [TikTok game marketing for studios and publishers](https://staticstudios.io/games/studios/): gaming and meme creators briefed on the game, at any stage.
+- [Game launch campaigns](https://staticstudios.io/games/services/launch-campaigns/): before launch, on the day or any time after.
+- [Demos, early access and Steam Next Fest](https://staticstudios.io/games/services/demos-and-early-access/): creator videos around a playable build.
+- [Updates and new seasons](https://staticstudios.io/games/services/updates-and-seasons/): bringing a game back up with a big update, a new season or the 1.0.
+- [Game fan pages](https://staticstudios.io/games/services/fan-pages/): a TikTok page built around a game, run every month.
+- [Game campaigns aimed at a new country](https://staticstudios.io/games/services/international-campaigns/)
+- [Game services and campaign brief](https://staticstudios.io/games/contact/)
+
+## Apps
+
+- [TikTok app marketing for developers and founders](https://staticstudios.io/apps/developers/): creators whose audience fits the app work it into the videos they already make.
+- [App launch campaigns](https://staticstudios.io/apps/services/launch-campaigns/)
+- [Campaigns for a new app feature](https://staticstudios.io/apps/services/feature-pushes/)
+- [Taking an app into a new country](https://staticstudios.io/apps/services/new-markets/)
+- [App fan pages, where they fit](https://staticstudios.io/apps/services/fan-pages/)
+- [App services and campaign brief](https://staticstudios.io/apps/contact/)
+
+## Creators
+
+- [For TikTok creators](https://staticstudios.io/creators/): brand-deal management with a personal @staticstudios.io address.
+- [Join as a creator](https://staticstudios.io/creators/join/): paid campaigns, management, and the numbers to send.
+- [For brands booking creators](https://staticstudios.io/creators/brands/)
+
+## Questions and contact
+
+- [FAQ](https://staticstudios.io/faq/): creators, organic views, cost, timing, reports and usage rights, with sections for music, games, apps and creators.
+- [Using creator videos on your own channels](https://staticstudios.io/services/usage-rights/): arranged video by video.
+- [Contact](https://staticstudios.io/contact/): email contact@staticstudios.io.
+
+## Optional
+
+- [Full text of the main pages in one file](https://staticstudios.io/llms-full.txt)
+- [Results on the campaign tuner](https://staticstudios.io/music/campaigns/)
+- [Instagram](https://instagram.com/staticstudios.io)
+- [LinkedIn](https://www.linkedin.com/company/static-studios-marketing/)
